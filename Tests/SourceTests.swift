@@ -5,11 +5,12 @@ import Testing
 
 @Test func recommendationsOnlyUseAccessibleRepositories() {
   let inventory = Directory(
-    organizations: ["TodayTix", "Elsewhere"],
-    repositories: ["TodayTix/portal", "TodayTix/calendar-ui", "Elsewhere/portal"],
-    teams: ["TodayTix/web", "Elsewhere/design"])
+    organizations: ["Company", "Elsewhere"],
+    repositories: ["Company/portal", "Company/calendar-ui", "Elsewhere/portal", "Elsewhere/other"],
+    teams: ["Company/web", "Elsewhere/design"])
   let sources = Sources.suggested(inventory)
-  #expect(sources.repositories == ["TodayTix/portal", "TodayTix/calendar-ui"])
+  #expect(
+    sources.repositories == ["Company/portal", "Company/calendar-ui", "Elsewhere/portal"])
   #expect(sources.teams == Set(inventory.teams))
   #expect(sources.direct)
   #expect(sources.organizations.isEmpty)

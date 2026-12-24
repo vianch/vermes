@@ -15,12 +15,12 @@ struct Sources: Codable, Equatable, Sendable {
   var direct = true
 
   static func suggested(_ directory: Directory) -> Sources {
-    let names = [
+    let names: Set<String> = [
       "portal", "web-monorepo", "platform", "venue-ui", "calendar", "calendar-ui",
-      "tt-react-calendar",
     ]
-    let defaults = names.map { "todaytix/\($0)" }
-    let repositories = directory.repositories.filter { defaults.contains($0.lowercased()) }
+    let repositories = directory.repositories.filter {
+      names.contains($0.split(separator: "/").last?.lowercased() ?? "")
+    }
     return Sources(repositories: Set(repositories), teams: Set(directory.teams))
   }
 
