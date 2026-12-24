@@ -29,7 +29,7 @@ This build is signed locally and has no Apple notarization. Verify the source be
 | [Set up Claude reviews](#review-with-claude) | Open **Settings → Claude reviews** |
 | Clear a PR from the inbox | Dismiss it locally. Restore it in **Dismissed** or wait for a new commit |
 
-**Settings → Manage sources** combines selected repositories with every visible repository in selected organizations. Teams add review requests across repositories. The personal option includes direct reviews, assignments and [mentions found by GitHub](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests), including comments. Suggested sources include accessible repositories named `portal`, `web-monorepo`, `platform`, `venue-ui`, `calendar` or `calendar-ui`. You can replace those suggestions. Project filters may need `read:project`. GitHub search limits each source to 1,000 results.
+**Settings → Manage sources** combines selected repositories with every visible repository in selected organizations. Teams add review requests across repositories. The personal option includes direct reviews, assignments and [mentions found by GitHub](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests), including comments. Suggested sources select your accessible teams. You can replace those suggestions. Project filters may need `read:project`. GitHub search limits each source to 1,000 results.
 
 Click a header to sort and click again to reverse the order. Filters and sorting apply across all pages. The footer offers 10, 15, 25, 50 or 100 rows. **All activity** includes up to 100 recent merges and closures observed during the current session.
 

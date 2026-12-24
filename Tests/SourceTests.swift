@@ -3,14 +3,13 @@ import Testing
 
 @testable import InboxCore
 
-@Test func recommendationsOnlyUseAccessibleRepositories() {
+@Test func recommendationsSuggestAccessibleTeams() {
   let inventory = Directory(
     organizations: ["Company", "Elsewhere"],
-    repositories: ["Company/portal", "Company/calendar-ui", "Elsewhere/portal", "Elsewhere/other"],
+    repositories: ["Company/app", "Elsewhere/app"],
     teams: ["Company/web", "Elsewhere/design"])
   let sources = Sources.suggested(inventory)
-  #expect(
-    sources.repositories == ["Company/portal", "Company/calendar-ui", "Elsewhere/portal"])
+  #expect(sources.repositories.isEmpty)
   #expect(sources.teams == Set(inventory.teams))
   #expect(sources.direct)
   #expect(sources.organizations.isEmpty)

@@ -15,13 +15,7 @@ struct Sources: Codable, Equatable, Sendable {
   var direct = true
 
   static func suggested(_ directory: Directory) -> Sources {
-    let names: Set<String> = [
-      "portal", "web-monorepo", "platform", "venue-ui", "calendar", "calendar-ui",
-    ]
-    let repositories = directory.repositories.filter {
-      names.contains($0.split(separator: "/").last?.lowercased() ?? "")
-    }
-    return Sources(repositories: Set(repositories), teams: Set(directory.teams))
+    Sources(teams: Set(directory.teams))
   }
 
   var searches: [String] {
