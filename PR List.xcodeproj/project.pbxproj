@@ -1,0 +1,97 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        A10000000000000000000001 = {
+            isa = PBXProject;
+            attributes = { BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; };
+            buildConfigurationList = A10000000000000000000002;
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = A10000000000000000000003;
+            preferredProjectObjectVersion = 77;
+            productRefGroup = A10000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A10000000000000000000005);
+        };
+        A10000000000000000000003 = {
+            isa = PBXGroup;
+            children = (A10000000000000000000006, A10000000000000000000004);
+            sourceTree = "<group>";
+        };
+        A10000000000000000000006 = {
+            isa = PBXFileSystemSynchronizedRootGroup;
+            path = Sources;
+            sourceTree = "<group>";
+        };
+        A10000000000000000000004 = {
+            isa = PBXGroup;
+            children = (A10000000000000000000007);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        A10000000000000000000007 = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            includeInIndex = 0;
+            path = "PR List.app";
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        A10000000000000000000005 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000008;
+            buildPhases = (A10000000000000000000009, A1000000000000000000000A, A1000000000000000000000B);
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (A10000000000000000000006);
+            name = "PR List";
+            productName = "PR List";
+            productReference = A10000000000000000000007;
+            productType = "com.apple.product-type.application";
+        };
+        A10000000000000000000009 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A1000000000000000000000A = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A1000000000000000000000B = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A10000000000000000000002 = { isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000C, A1000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A10000000000000000000008 = { isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000E, A1000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A1000000000000000000000C = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 6.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; name = Debug; };
+        A1000000000000000000000D = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 6.0; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+        A1000000000000000000000E = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                CURRENT_PROJECT_VERSION = 5;
+                GENERATE_INFOPLIST_FILE = YES;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+                INFOPLIST_KEY_NSAppleEventsUsageDescription = "Open Terminal for GitHub login or to start a Claude review when you choose that action.";
+                MARKETING_VERSION = 1.3;
+                PRODUCT_BUNDLE_IDENTIFIER = dev.vianch.PRList;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+            };
+            name = Debug;
+        };
+        A1000000000000000000000F = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                CURRENT_PROJECT_VERSION = 5;
+                GENERATE_INFOPLIST_FILE = YES;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+                INFOPLIST_KEY_NSAppleEventsUsageDescription = "Open Terminal for GitHub login or to start a Claude review when you choose that action.";
+                MARKETING_VERSION = 1.3;
+                PRODUCT_BUNDLE_IDENTIFIER = dev.vianch.PRList;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+            };
+            name = Release;
+        };
+    };
+    rootObject = A10000000000000000000001;
+}

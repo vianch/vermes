@@ -1,0 +1,8 @@
+{
+  "images": [
+    { "filename": "MenuOctopus.png", "idiom": "mac", "scale": "1x" },
+    { "filename": "MenuOctopus@2x.png", "idiom": "mac", "scale": "2x" }
+  ],
+  "properties": { "template-rendering-intent": "template" },
+  "info": { "author": "xcode", "version": 1 }
+}
